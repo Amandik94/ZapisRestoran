@@ -1,0 +1,100 @@
+/* Общий фон */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0d6c3, #91804e);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Заголовок */
+h2 {
+    position: absolute;
+    top: 60px;
+    color: #ffffff;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+/* Форма */
+form {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Анимация */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Поля */
+form p {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+/* Фокус */
+input:focus {
+    border-color: #e0d6c3;
+    box-shadow: 0 0 8px rgba(224, 214, 195, 0.5);
+}
+
+/* Кнопка */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #e0d6c3, #91804e);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover эффект */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Ссылка */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+a:hover {
+    text-decoration: underline;
+    opacity: 0.9;
+}

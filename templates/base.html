@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header_title">Zapis Restoran</h1>
+            <nav class="header_nav">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="#">Restoran</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="/images/">Images</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <div class="header_search">
+                <input type="text" placeholder="Поиск..." />
+            </div>
+
+            {% if user.is_authenticated %}
+                <div class="header_user">
+                    <span>{{ user.username }}</span>
+                    <a href="/logout/">Logout</a>
+                </div>
+            {% else %}
+                <div class="header_auth">
+                    <a href="/login/">Login</a>
+                    <a href="/register/">Register</a>
+                </div>
+            {% endif %}
+
+        </div>
+    </header>
+    {% block content %}
+
+    {% endblock %}
+</body>
+</html>
